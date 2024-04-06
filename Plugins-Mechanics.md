@@ -4,7 +4,7 @@ Theses Mechanics are Mechanics that need plugin to work.
 
 ## Open Menu Mechanic
 
-This mechanic open a menu from the DeluxeMenu plugin to the player.
+This mechanic open a menu from the DeluxeMenu or zMenu plugin to the player.
 
 ### Fields
 
