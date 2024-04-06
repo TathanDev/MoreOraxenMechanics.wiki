@@ -62,3 +62,30 @@ This mechanic give to a Player an effect when he walk on a block.
       duration: 2000
       amplifier: 1 
 ```
+
+## Multiple Effects
+
+Give multiple effect to a player.
+
+### Fields
+
+- list : a list of EffectConfiguration
+
+#### Effect Configuration
+
+- effect : the effect name
+- duration : the effect duration
+- amplifier : the effect amplifier
+
+### Example
+```yml
+  Mechanics:
+    effects:
+      list:
+        - effect: glowing
+          duration: 2100
+          amplifier: 2
+        - effect: levitation
+          duration: 2100
+          amplifier: 2
+```
